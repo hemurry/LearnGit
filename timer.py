@@ -8,12 +8,19 @@ def countdown(seconds):
         seconds -= 1
     print("\r时间到！  ")
 
+def parse_time(text):
+    if ":" in text:
+        parts = text.split(":")
+        return int(parts[0]) * 60 + int(parts[1])
+    return int(text)
+
 def main():
     try:
-        total = int(input("请输入倒计时秒数: "))
+        raw = input("请输入倒计时 (秒 或 分:秒): ")
+        total = parse_time(raw)
         countdown(total)
     except ValueError:
-        print("请输入有效的数字！")
+        print("格式错误！请输秒数（如 90）或 分:秒（如 1:30）")
 
 if __name__ == "__main__":
     main()
