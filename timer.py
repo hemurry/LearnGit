@@ -7,6 +7,9 @@ def countdown(seconds):
         time.sleep(1)
         seconds -= 1
     print("\r时间到！  ")
+    for _ in range(3):
+        print("\a", end="", flush=True)
+        time.sleep(0.3)
 
 def parse_time(text):
     if ":" in text:
