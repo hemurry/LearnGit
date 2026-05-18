@@ -6,7 +6,7 @@ def countdown(seconds):
         print(f"\r{mins:02d}:{secs:02d}", end="")
         time.sleep(1)
         seconds -= 1
-    print("\r时间到！  ")
+    print("\r现在时间到！  ")
 
 def main():
     try:
