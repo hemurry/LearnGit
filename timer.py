@@ -15,5 +15,6 @@ def main():
     except ValueError:
         print("请输入有效的数字！")
 
+
 if __name__ == "__main__":
     main()
