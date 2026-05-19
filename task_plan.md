@@ -11,16 +11,16 @@
 ### 阶段 1：Git 基础概念与配置
 - [x] 理解 Git 的核心概念（仓库、提交、快照 vs 差异）
 - [x] 配置 Git 用户信息（已完成）
-- [ ] 掌握 git init / add / commit / status / log
-- [ ] 理解 .gitignore 的用法
-- **状态：** in_progress
+- [x] 掌握 git init / add / commit / status / log
+- [x] 理解 .gitignore 的用法
+- **状态：** complete
 
 ### 阶段 2：分支与合并
-- [ ] 理解分支的概念和用途
-- [ ] 掌握 git branch / checkout / switch / merge
-- [ ] 理解快进合并与三方合并
-- [ ] 解决合并冲突
-- **状态：** pending
+- [x] 理解分支的概念和用途
+- [x] 掌握 git branch / checkout / switch / merge
+- [x] 理解快进合并与三方合并
+- [x] 解决合并冲突
+- **状态：** complete
 
 ### 阶段 3：远程仓库与 GitHub
 - [x] 理解远程仓库的概念
